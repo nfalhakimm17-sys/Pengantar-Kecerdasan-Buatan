@@ -1,0 +1,1 @@
+Letakkan video animasi pengenalan (MP4) di folder ini, lalu isi alamatnya di js/data/situs.js.

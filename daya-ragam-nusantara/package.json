@@ -1,0 +1,17 @@
+{
+  "name": "daya-ragam-nusantara",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Platform komunitas budaya digital",
+  "scripts": {
+    "dev": "netlify dev",
+    "foto": "node tools/ambil-foto.mjs",
+    "deploy": "netlify deploy --prod",
+    "build:satu-berkas": "python3 tools/build.py"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  },
+  "engines": { "node": ">=22" }
+}

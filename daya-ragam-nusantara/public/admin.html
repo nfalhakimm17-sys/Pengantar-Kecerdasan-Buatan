@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin | Daya Ragam Nusantara</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <style>
+    .admin { max-width: 920px; padding-block: 32px 80px; }
+    .admin section { margin-top: 40px; }
+    .daftar { display: grid; gap: 14px; }
+    .tabel { overflow-x: auto; background: var(--putih); border: 1px solid var(--garis); border-radius: var(--r-m); }
+    table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+    th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--garis); white-space: nowrap; }
+    .foto-admin { max-width: 280px; border-radius: var(--r-s); }
+  </style>
+</head>
+<body>
+  <main class="wadah admin">
+    <p><a href="index.html">← Kembali ke website</a></p>
+    <h1>Panel Admin</h1>
+    <form class="kotak-form" id="masuk" style="max-width:420px">
+      <div class="bidang"><label for="token">Token admin</label><input id="token" type="password" autocomplete="current-password" required></div>
+      <button class="btn btn-utama" type="submit">Masuk</button>
+      <span class="petunjuk">Nilai variabel ADMIN_TOKEN yang kamu atur di Netlify.</span>
+    </form>
+    <p id="pesan" class="galat" role="alert"></p>
+    <div id="isi" hidden></div>
+  </main>
+  <script src="js/utils.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

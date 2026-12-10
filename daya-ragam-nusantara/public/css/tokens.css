@@ -1,0 +1,29 @@
+/* Sistem desain DAYA RAGAM NUSANTARA. Ubah warna dan font di sini. */
+:root {
+  color-scheme: light;
+  --krem: #f6eedf;
+  --krem-tua: #ecdfc6;
+  --putih: #fffcf6;
+  --terakota: #b4502c;
+  --terakota-tua: #8e3a1c;
+  --cokelat: #43291d;
+  --cokelat-muda: #7a5c48;
+  --navy: #1d2d50;
+  --navy-muda: #34507f;
+  --emas: #d99e2b;
+  --emas-muda: #f3d58f;
+  --daun: #3f6a55;
+  --marun: #7e2433;
+  --garis: rgba(67, 41, 29, .14);
+
+  --font-judul: 'Bricolage Grotesque', 'Trebuchet MS', system-ui, sans-serif;
+  --font-isi: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+
+  --r-s: 10px;
+  --r-m: 18px;
+  --r-l: 28px;
+  --bayang: 0 2px 6px rgba(67,41,29,.06), 0 14px 34px rgba(67,41,29,.09);
+  --bayang-naik: 0 6px 14px rgba(67,41,29,.1), 0 26px 52px rgba(67,41,29,.16);
+  --lebar: 1180px;
+  --tinggi-nav: 72px;
+}

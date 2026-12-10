@@ -1,0 +1,1 @@
+Letakkan foto budaya di folder ini, lalu isi properti "foto" pada data.
